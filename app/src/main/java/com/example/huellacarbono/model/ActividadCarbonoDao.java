@@ -46,7 +46,7 @@ public class ActividadCarbonoDao {
         return lista;
     }
 
-    // 🔥 RESULTADO FINAL
+
     public double obtenerHuellaTotal() {
         double total = 0;
         db = conexion.getReadableDatabase();

@@ -10,7 +10,7 @@
         android:layout_width="match_parent"
         android:layout_height="wrap_content">
 
-        <!-- TÍTULO -->
+
         <TextView
             android:text="Calculadora de Huella de Carbono"
             android:textSize="20sp"
@@ -21,7 +21,7 @@
             android:layout_width="match_parent"
             android:layout_height="wrap_content"/>
 
-        <!-- CAMPOS -->
+
         <Spinner
             android:id="@+id/spTipo"
             android:layout_width="match_parent"
@@ -42,7 +42,7 @@
             android:layout_width="match_parent"
             android:layout_height="wrap_content"/>
 
-        <!-- BOTONES -->
+
         <Button
             android:id="@+id/btnGuardar"
             android:text="Registrar Actividad"
@@ -61,7 +61,7 @@
             android:layout_width="match_parent"
             android:layout_height="wrap_content"/>
 
-        <!-- RESULTADO -->
+
         <TextView
             android:id="@+id/txtResultado"
             android:text="Huella total: 0 kg CO₂"
@@ -73,7 +73,7 @@
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"/>
 
-        <!-- HISTORIAL -->
+
         <TextView
             android:text="Historial de Actividades"
             android:textStyle="bold"

@@ -30,7 +30,7 @@ public class ActividadCarbono {
         }
     }
 
-    // 🔹 POO: mostrar datos reales en el ListView
+
     @Override
     public String toString() {
         return "Actividad: " + tipoActividad +
@@ -39,7 +39,7 @@ public class ActividadCarbono {
                 "\nFecha: " + fecha;
     }
 
-    // Getters y Setters
+
     public int getId() { return id; }
     public void setId(int id) { this.id = id; }
 
